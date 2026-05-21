@@ -1,0 +1,25 @@
+# Simulation and output files
+simv
+*.vvp
+*.vcd
+*.out
+*.log
+
+# Waveform dump files
+*.fst
+*.lxt*
+*.ghw
+*.gtkw
+
+# Work directories
+work/
+obj_dir/
+.vscode/
+
+# OS and editor files
+*~
+*.swp
+.DS_Store
+
+# User-specific files
+*.bak
